@@ -18,7 +18,7 @@ It was built and refined over months of weekly videos on a real educational chan
 
 ## Install
 
-**Claude apps (claude.ai / desktop)**: download `youtube-scriptwriter_v1.skill` from the [latest release](../../releases/latest) (it's a zip), then upload it in Claude's Skills settings. Skills must be enabled on your plan/organisation.
+**Claude apps (claude.ai / desktop)**: download `youtube-scriptwriter_v1.skill` from [here](https://github.com/jaimezenfinance/youtube-scriptwriter/raw/main/download/youtube-scriptwriter_v1.skill) (it's a zip), then upload it in Claude's Skills settings. Skills must be enabled on your plan/organisation.
 
 **Claude Code**: unzip it into `~/.claude/skills/` (personal) or `.claude/skills/` inside your project.
 
